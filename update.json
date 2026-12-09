@@ -1,8 +1,8 @@
 {
-  "versionCode": 330,
-  "versionName": "1.0.22.7",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v330/liuli-tv-1.0.22.7.apk",
-  "sha256": "4d2ca252f8fad73be758f2a0735a1e3133edb0e9d44121a2460b87fe6f20e2da",
-  "size": 3965472,
-  "notes": "下载取消现在是真的断开：读循环每 8KB 检查取消标记，实测 3ms 中断，不再读完 4MB 才返回；取消后立刻重开也不再双线程抢带宽。"
+  "versionCode": 331,
+  "versionName": "1.0.22.8",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v331/liuli-tv-1.0.22.8.apk",
+  "sha256": "309e52b7acc2cc8dd36b01bb4c694bfa860e52351672298216f1aa0a57062362",
+  "size": 3965415,
+  "notes": "取消标志改为每轮独立：取消后立刻重开，旧线程不会再被新一轮的 false 覆盖；已装好的旧安装包会随记录一起清掉。"
 }

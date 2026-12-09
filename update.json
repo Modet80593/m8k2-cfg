@@ -1,0 +1,8 @@
+{
+  "versionCode": 326,
+  "versionName": "1.0.22.3",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v326/liuli-tv-1.0.22.3.apk",
+  "sha256": "eefa4f405c1e2dfeca86f001722d39bcac08e956dc03d616eba59bf78a07058a",
+  "size": 3963810,
+  "notes": "加固：更新地址前缀改为加密常量，安装包内不再出现仓库账号名与域名；清单校验值缺失或长度不对时整条不认；下载中重复点击给出提示。"
+}

@@ -1,8 +1,8 @@
 {
-  "versionCode": 329,
-  "versionName": "1.0.22.6",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v329/liuli-tv-1.0.22.6.apk",
-  "sha256": "bdc5b5116b42fcd254bd91225999e37761da78d2d939c5321f9abb2b1abe6846",
-  "size": 3964941,
-  "notes": "待安装的更新包不再被「稍后」丢掉：选稍后下次还会问，选「不再提示」才丢弃。"
+  "versionCode": 330,
+  "versionName": "1.0.22.7",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v330/liuli-tv-1.0.22.7.apk",
+  "sha256": "4d2ca252f8fad73be758f2a0735a1e3133edb0e9d44121a2460b87fe6f20e2da",
+  "size": 3965472,
+  "notes": "下载取消现在是真的断开：读循环每 8KB 检查取消标记，实测 3ms 中断，不再读完 4MB 才返回；取消后立刻重开也不再双线程抢带宽。"
 }

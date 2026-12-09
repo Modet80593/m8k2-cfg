@@ -1,8 +1,8 @@
 {
-  "versionCode": 328,
-  "versionName": "1.0.22.5",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v328/liuli-tv-1.0.22.5.apk",
-  "sha256": "324b10d190e9f3bff5de71ba9921583091a91b060182ab619f17681e7954761c",
-  "size": 3964911,
-  "notes": "检查更新失败时说明具体原因：是网络不通、清单格式不对，还是清单少了校验值。"
+  "versionCode": 329,
+  "versionName": "1.0.22.6",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v329/liuli-tv-1.0.22.6.apk",
+  "sha256": "bdc5b5116b42fcd254bd91225999e37761da78d2d939c5321f9abb2b1abe6846",
+  "size": 3964941,
+  "notes": "待安装的更新包不再被「稍后」丢掉：选稍后下次还会问，选「不再提示」才丢弃。"
 }

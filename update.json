@@ -1,8 +1,8 @@
 {
-  "versionCode": 326,
-  "versionName": "1.0.22.3",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v326/liuli-tv-1.0.22.3.apk",
-  "sha256": "eefa4f405c1e2dfeca86f001722d39bcac08e956dc03d616eba59bf78a07058a",
-  "size": 3963810,
-  "notes": "加固：更新地址前缀改为加密常量，安装包内不再出现仓库账号名与域名；清单校验值缺失或长度不对时整条不认；下载中重复点击给出提示。"
+  "versionCode": 327,
+  "versionName": "1.0.22.4",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v327/liuli-tv-1.0.22.4.apk",
+  "sha256": "448a5b3462055460dcbcfd25ff99bee2cf4bccaf57dbd27799b4b22eb7cf5115",
+  "size": 3964639,
+  "notes": "下载更新时可以取消了（返回键与「取消」按钮都行）；下载途中退出设置页不再突然弹出安装器，下次进入设置页再问你要不要装。"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 331,
-  "versionName": "1.0.22.8",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v331/liuli-tv-1.0.22.8.apk",
-  "sha256": "309e52b7acc2cc8dd36b01bb4c694bfa860e52351672298216f1aa0a57062362",
-  "size": 3965415,
-  "notes": "取消标志改为每轮独立：取消后立刻重开，旧线程不会再被新一轮的 false 覆盖；已装好的旧安装包会随记录一起清掉。"
+  "versionCode": 332,
+  "versionName": "1.0.22.9",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v332/liuli-tv-1.0.22.9.apk",
+  "sha256": "0889dd9fadbcefe73682962d214b64864b9dafae305ab9d1a01e7275afb2c156",
+  "size": 3965477,
+  "notes": "网页遥控可以操作更新弹窗的全部按钮了：方向键在「下载并安装 / 稍后 / 取消 / 不再提示 / 安装」之间循环，OK 点当前高亮那个。实体遥控行为不变。"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 333,
-  "versionName": "1.0.22.10",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v333/liuli-tv-1.0.22.10.apk",
-  "sha256": "ba523f844d51a3fdda567e8cc7d8ad01f5bf040dcd0a72bd972891cc2679bf2a",
-  "size": 3965234,
-  "notes": "网页遥控操作弹窗更顺手：按钮按屏幕从左到右排，左右键也能移动，弹窗开着时按方向键不会再偷偷挪动背景列表。"
+  "versionCode": 334,
+  "versionName": "1.0.22.11",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v334/liuli-tv-1.0.22.11.apk",
+  "sha256": "87180976edf06db9ee09487a27332ee00a834c41344084306cd7180d9216d1ba",
+  "size": 3966298,
+  "notes": "换台回到「点哪个分组就在哪个分组走」，走到边界才接下一组；要登录的频道自动隐藏（401 只藏一小时），预置名单新增 CHC家庭影院。"
 }

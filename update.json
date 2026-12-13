@@ -1,8 +1,8 @@
 {
-  "versionCode": 355,
-  "versionName": "1.0.22.32",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v355/liuli-tv-1.0.22.32.apk",
-  "sha256": "35e65311a087ee9cb8ae27c214251ba18f77d4ffe4d2c62db68ac20f0c4bde00",
-  "size": 4910264,
-  "notes": "遥控页弹窗可读；设置页直播源诊断；源快照断网可用"
+  "versionCode": 364,
+  "versionName": "1.0.22.41",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v364/liuli-tv-1.0.22.41.apk",
+  "sha256": "f6fecd43be31b04df8f03481e6dc1c63b887434d16cfd1a4ff3708dff4b4ab0e",
+  "size": 4912832,
+  "notes": "订阅源改加密 .dat；纯文本源恢复；坏缓存不再滞留"
 }

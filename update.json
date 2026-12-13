@@ -1,8 +1,8 @@
 {
-  "versionCode": 349,
-  "versionName": "1.0.22.26",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v349/liuli-tv-1.0.22.26.apk",
-  "sha256": "a089dd3bc02fa185ba3f14a8493898e16c5500635a7ff4d47a82179f8e9c7893",
-  "size": 4869525,
-  "notes": "安卓 12+ 改用 GET_SIGNING_CERTIFICATES 校验签名，修部分机型下载后报「签名不符」装不上；换台复用频道列表快照。"
+  "versionCode": 355,
+  "versionName": "1.0.22.32",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v355/liuli-tv-1.0.22.32.apk",
+  "sha256": "35e65311a087ee9cb8ae27c214251ba18f77d4ffe4d2c62db68ac20f0c4bde00",
+  "size": 4910264,
+  "notes": "遥控页弹窗可读；设置页直播源诊断；源快照断网可用"
 }

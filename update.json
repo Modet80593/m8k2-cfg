@@ -1,8 +1,8 @@
 {
-  "versionCode": 334,
-  "versionName": "1.0.22.11",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v334/liuli-tv-1.0.22.11.apk",
-  "sha256": "87180976edf06db9ee09487a27332ee00a834c41344084306cd7180d9216d1ba",
-  "size": 3966298,
-  "notes": "换台回到「点哪个分组就在哪个分组走」，走到边界才接下一组；要登录的频道自动隐藏（401 只藏一小时），预置名单新增 CHC家庭影院。"
+  "versionCode": 349,
+  "versionName": "1.0.22.26",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v349/liuli-tv-1.0.22.26.apk",
+  "sha256": "a089dd3bc02fa185ba3f14a8493898e16c5500635a7ff4d47a82179f8e9c7893",
+  "size": 4869525,
+  "notes": "安卓 12+ 改用 GET_SIGNING_CERTIFICATES 校验签名，修部分机型下载后报「签名不符」装不上；换台复用频道列表快照。"
 }

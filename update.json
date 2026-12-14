@@ -1,8 +1,8 @@
 {
-  "versionCode": 368,
-  "versionName": "1.0.22.45",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v368/liuli-tv-1.0.22.45.apk",
-  "sha256": "15b8f544ed5e22170bf2325ffa2303aacef137da87297e42b32e84198e12ee35",
-  "size": 4916779,
-  "notes": "诊断可一键发出；地址打码补齐裸 IP 与裸域名；类名与包名不误伤"
+  "versionCode": 409,
+  "versionName": "1.0.22.86",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v409/liuli-tv-1.0.22.86.apk",
+  "sha256": "1999a3c4b80accb992dd1e55b91d222242e851b74811a1a09551a548ce3c5e92",
+  "size": 8478594,
+  "notes": "网页遥控加源修完一轮：发名称不再落到地址框，裸域名自动补 http://，非白名单协议直接拒；IJK 直播断流先原地重开、首帧超时分两轮判定；AC3/E-AC3/DTS 各自探测。"
 }

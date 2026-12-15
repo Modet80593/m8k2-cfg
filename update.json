@@ -1,8 +1,8 @@
 {
-  "versionCode": 409,
-  "versionName": "1.0.22.86",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v409/liuli-tv-1.0.22.86.apk",
-  "sha256": "1999a3c4b80accb992dd1e55b91d222242e851b74811a1a09551a548ce3c5e92",
-  "size": 8478594,
-  "notes": "网页遥控加源修完一轮：发名称不再落到地址框，裸域名自动补 http://，非白名单协议直接拒；IJK 直播断流先原地重开、首帧超时分两轮判定；AC3/E-AC3/DTS 各自探测。"
+  "versionCode": 416,
+  "versionName": "1.0.22.93",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v416/liuli-tv-1.0.22.93.apk",
+  "sha256": "1e9bee08d4d25bd819a72d2a8537106cb175162de3f07701e509cc33bbabfca8",
+  "size": 8493849,
+  "notes": "台标策略收尾：源带图先用源的，没图查内置索引下载仓库图标，仍然没有就留白显示文字，App 不再本地绘制。索引改后台预载并做全角/空格/大小写归一化，下载走镜像链，失败地址 10 分钟负缓存；网络恢复与清空缓存都会清失败表并补图。"
 }

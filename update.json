@@ -1,8 +1,8 @@
 {
-  "versionCode": 416,
-  "versionName": "1.0.22.93",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v416/liuli-tv-1.0.22.93.apk",
-  "sha256": "1e9bee08d4d25bd819a72d2a8537106cb175162de3f07701e509cc33bbabfca8",
-  "size": 8493849,
-  "notes": "台标策略收尾：源带图先用源的，没图查内置索引下载仓库图标，仍然没有就留白显示文字，App 不再本地绘制。索引改后台预载并做全角/空格/大小写归一化，下载走镜像链，失败地址 10 分钟负缓存；网络恢复与清空缓存都会清失败表并补图。"
+  "versionCode": 420,
+  "versionName": "1.0.22.97",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v420/liuli-tv-1.0.22.97.apk",
+  "sha256": "1b96d2bc50291486b829a56be722db8b8d2f0b7e74559ab6aeabf4a0d303a439",
+  "size": 8495346,
+  "notes": "台标索引改成启动时在线拉取：仓库加台标不用再发版。修复定期重拉失效（版本相同也落盘，24 小时 TTL 才真正生效，不再每次冷启动拉一遍）。清空缓存会真正复位内存索引。「清空缓存」× 后台加载的竞态加 generation 兜底；索引地址加白名单，混进源地址或端口整体拒收。"
 }

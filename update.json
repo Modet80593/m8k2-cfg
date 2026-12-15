@@ -1,8 +1,8 @@
 {
-  "versionCode": 420,
-  "versionName": "1.0.22.97",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v420/liuli-tv-1.0.22.97.apk",
-  "sha256": "1b96d2bc50291486b829a56be722db8b8d2f0b7e74559ab6aeabf4a0d303a439",
-  "size": 8495346,
-  "notes": "台标索引改成启动时在线拉取：仓库加台标不用再发版。修复定期重拉失效（版本相同也落盘，24 小时 TTL 才真正生效，不再每次冷启动拉一遍）。清空缓存会真正复位内存索引。「清空缓存」× 后台加载的竞态加 generation 兜底；索引地址加白名单，混进源地址或端口整体拒收。"
+  "versionCode": 432,
+  "versionName": "1.0.23.9",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v432/liuli-tv-1.0.23.9.apk",
+  "sha256": "1de16791f26c2c5d5ffef8e9e3e8726842b300f19001ef0b2a70e5eb7ae9f6ea",
+  "size": 8497907,
+  "notes": "按键与锁定收尾（v421–v432，播放引擎未动）：锁定后实体遥控/网页遥控的音量仍可用，其余操作只提示解锁；设置页前台只放行方向键、OK、返回与网页文字输入，其余动作提示；弹窗内左右键等同上下；返回键长按上锁，短按/长按/触屏/网页按钮均可解锁；长按 OK 收藏仅限频道卡片；开机自启并入「启动自动播放」，打开 App 一律自动播。"
 }

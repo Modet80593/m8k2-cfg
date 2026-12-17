@@ -1,8 +1,8 @@
 {
-  "versionCode": 442,
-  "versionName": "1.0.23.19",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v442/liuli-tv-1.0.23.19.apk",
-  "sha256": "dd17a4bb3cd6e68b3e615bf8f71bee4277aad3ec63640f5c5e0b8c7c16064746",
-  "size": 8499363,
-  "notes": "v442：修「切 IJK 内核时整机闪退」——编码兜底改强制软解；崩溃护栏（切 IJK 崩过一次就停用自动切、改直接换线）；设置页新增「上次崩溃记录」。其余同 v441。"
+  "versionCode": 443,
+  "versionName": "1.0.23.20",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v443/liuli-tv-1.0.23.20.apk",
+  "sha256": "f667c35a6724ec68b1b4472b9600b02e64b16a93ce2f15e699f04c1308e75dae",
+  "size": 8499444,
+  "notes": "v443：维护区去掉重复的「上次崩溃记录」；「崩溃日志」空白时说明是原生层崩溃，并显示 IJK 自动兜底是否已停用。v442 起切 IJK 走强制软解 + 崩过就停用自动兜底。"
 }

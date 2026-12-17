@@ -1,8 +1,8 @@
 {
-  "versionCode": 445,
-  "versionName": "1.0.23.22",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v445/liuli-tv-1.0.23.22.apk",
-  "sha256": "350517d427b4f8c2ecc34abd639df4508ff720500d419ce2feaab7365346f580",
-  "size": 8499409,
-  "notes": "v445：崩溃标记只在「编码兜底」路径写；用户自己选「全部用IJK」时不再写，划掉进程不会被误判成崩过。"
+  "versionCode": 446,
+  "versionName": "1.0.23.23",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v446/liuli-tv-1.0.23.23.apk",
+  "sha256": "2d2bd2a2b7748b068c0ea0ee1d27ca19daaa64f6bfd1da0d6e0323425d3ca2fb",
+  "size": 5534946,
+  "notes": "v446：打开 R8 + 资源裁剪，APK 8.50MB→5.53MB，方法数 64834→9253（IJK/ExoPlayer 扩展的 JNI 与反射入口已保留）；手动 IJK 崩溃留痕迹；诊断补内核/IJK 兜底状态。本版改动集中在编译期，请回归：起播、换台换线、设置页、网页遥控、IJK 兜底、老盒子安装。"
 }

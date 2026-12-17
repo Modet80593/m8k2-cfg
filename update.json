@@ -1,8 +1,8 @@
 {
-  "versionCode": 443,
-  "versionName": "1.0.23.20",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v443/liuli-tv-1.0.23.20.apk",
-  "sha256": "f667c35a6724ec68b1b4472b9600b02e64b16a93ce2f15e699f04c1308e75dae",
-  "size": 8499444,
-  "notes": "v443：维护区去掉重复的「上次崩溃记录」；「崩溃日志」空白时说明是原生层崩溃，并显示 IJK 自动兜底是否已停用。v442 起切 IJK 走强制软解 + 崩过就停用自动兜底。"
+  "versionCode": 444,
+  "versionName": "1.0.23.21",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v444/liuli-tv-1.0.23.21.apk",
+  "sha256": "563264c1914507f6fa4f436e84c316da32fd789c9c1e70efa03cf2e2e161369b",
+  "size": 8499436,
+  "notes": "v444：修「IJK 解码方式」设置失效（编码兜底仍固定软解，全部用IJK按设置走）；正常释放时清掉崩溃标记，换台/退出不会再被误判成崩过；新增 ijkSeq，旧引擎迟到回调不再误清新标记。"
 }

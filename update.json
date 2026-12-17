@@ -1,8 +1,8 @@
 {
-  "versionCode": 444,
-  "versionName": "1.0.23.21",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v444/liuli-tv-1.0.23.21.apk",
-  "sha256": "563264c1914507f6fa4f436e84c316da32fd789c9c1e70efa03cf2e2e161369b",
-  "size": 8499436,
-  "notes": "v444：修「IJK 解码方式」设置失效（编码兜底仍固定软解，全部用IJK按设置走）；正常释放时清掉崩溃标记，换台/退出不会再被误判成崩过；新增 ijkSeq，旧引擎迟到回调不再误清新标记。"
+  "versionCode": 445,
+  "versionName": "1.0.23.22",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v445/liuli-tv-1.0.23.22.apk",
+  "sha256": "350517d427b4f8c2ecc34abd639df4508ff720500d419ce2feaab7365346f580",
+  "size": 8499409,
+  "notes": "v445：崩溃标记只在「编码兜底」路径写；用户自己选「全部用IJK」时不再写，划掉进程不会被误判成崩过。"
 }

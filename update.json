@@ -1,8 +1,8 @@
 {
-  "versionCode": 441,
-  "versionName": "1.0.23.18",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v441/liuli-tv-1.0.23.18.apk",
-  "sha256": "fda937e71b8e43fd7c2e7a4aeb2e099c393c125bba7df3a66423a64f09ea9727",
-  "size": 8498775,
-  "notes": "v433–v441：网页遥控长按不再弹浏览器菜单（屏蔽广告/页面内查找彻底消失），按键改触摸触发；弹窗说明区样式修好，长地址不再撑宽页面；状态栏提示与对勾键面统一为「轻点中间键」。信息条：换线（含自动换线）弹条并保留「换线 x/y」提示，正常换台不弹，调音量不续时，连续换线不再闪；停手 6 秒收起，只有操作工具栏才续时。线路排序改为稳优先（连续成功→实测带宽→毫秒）。"
+  "versionCode": 442,
+  "versionName": "1.0.23.19",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v442/liuli-tv-1.0.23.19.apk",
+  "sha256": "dd17a4bb3cd6e68b3e615bf8f71bee4277aad3ec63640f5c5e0b8c7c16064746",
+  "size": 8499363,
+  "notes": "v442：修「切 IJK 内核时整机闪退」——编码兜底改强制软解；崩溃护栏（切 IJK 崩过一次就停用自动切、改直接换线）；设置页新增「上次崩溃记录」。其余同 v441。"
 }

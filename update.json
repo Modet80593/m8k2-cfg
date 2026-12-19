@@ -1,8 +1,8 @@
 {
-  "versionCode": 446,
-  "versionName": "1.0.23.23",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v446/liuli-tv-1.0.23.23.apk",
-  "sha256": "2d2bd2a2b7748b068c0ea0ee1d27ca19daaa64f6bfd1da0d6e0323425d3ca2fb",
-  "size": 5534946,
-  "notes": "v446：打开 R8 + 资源裁剪，APK 8.50MB→5.53MB，方法数 64834→9253（IJK/ExoPlayer 扩展的 JNI 与反射入口已保留）；手动 IJK 崩溃留痕迹；诊断补内核/IJK 兜底状态。本版改动集中在编译期，请回归：起播、换台换线、设置页、网页遥控、IJK 兜底、老盒子安装。"
+  "versionCode": 481,
+  "versionName": "1.0.23.58",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v481/liuli-tv-1.0.23.58.apk",
+  "sha256": "4021ca1f6ae5b934b103824b4ecf8361ebab94c9e886d71da97e791a143179ca",
+  "size": 4435831,
+  "notes": "v481：源侧假 4K 判据收紧且不再删空整台、内网线豁免；维护包附源侧脚本与校验。播放侧沿用 v478~v480：分辨率上限两档、HEVC 无硬解文案、软解兜底。内置快照 移动235台/832条、联通281台/1022条。请回归：起播、换台换线、设置页分辨率档、软解台出画面。"
 }

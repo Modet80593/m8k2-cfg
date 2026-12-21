@@ -1,8 +1,8 @@
 {
-  "versionCode": 493,
-  "versionName": "1.0.23.70",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v493/liuli-tv-1.0.23.70.apk",
-  "sha256": "6fce2f46df6137f8b9b87018512e168e9d291f501172371dbdd2082ec37b62f9",
-  "size": 4439944,
-  "notes": "v493：低内存盒子 4K 卡死修复（统一判据、1080i 上限 1088、4K 台跳过测速）；长按 OK 不再被工具栏按钮抢走；频道±换台；设置页「低配设备播放 4K」；网页遥控端口失败提示与自启动重试。请回归：1.5G~2G 盒子开 4K 台、1080i 台出画面、长按 OK、频道±。"
+  "versionCode": 499,
+  "versionName": "1.0.23.76",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v499/liuli-tv-1.0.23.76.apk",
+  "sha256": "cc9a88f0f7b2cbb54923886eb30fccbd1a6e40c767543340b1dd2befd3e41c69",
+  "size": 4442688,
+  "notes": "v499：线路测速优选改成和源侧同一套口径（稳 > 出画面快 > 画质）。HLS 真拉第一个切片再判可用，两轮不一致判「不稳」沉底，同档保持订阅里的画质顺序；结果按台存 24 小时，起播用上次真播成的线，按「换线」才回到最快那条；换网络自动作废。新增 OPT 诊断记录。请回归：多线路台连切几台、断网恢复、按换线、4K 台。"
 }

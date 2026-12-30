@@ -1,8 +1,8 @@
 {
-  "versionCode": 517,
-  "versionName": "1.0.23.94",
-  "url": "https://github.com/Modet80593/liuli-app/releases/download/v517/liuli-tv-1.0.23.94.apk",
-  "sha256": "ed73ef800807d946deb84c21e52ea185d92e902edff282c052414d98f076ee53",
-  "size": 4437377,
-  "notes": "v517：线路排序完全交回源侧，App 端不再测速优选、不再重排、不再记上次播成的线。进台固定播订阅给的线路一，按换线按源顺序走到底，信息条只显示线路几/几。删除 LineProbe 整套探测排序代码、lastGood 只写不读链路、设置页「线路测速优选」整行。升级自动清掉 line_pref 与 last_good_urls 旧缓存。线路一改由源侧按手机实测钉定：fafa 移动内网/荔枝网/咪咕央视优先，其次 fty.json，均需手机测通且分片能拉；播放列表正常但分片走运营商内网的假好线已剔除。请回归：多线路台连切、换线到底、断网恢复、4K 台、老盒子连续播放、覆盖安装后旧缓存是否清干净。"
+  "versionCode": 575,
+  "versionName": "1.0.23.152",
+  "url": "https://github.com/Modet80593/liuli-app/releases/download/v575/liuli-tv-1.0.23.152.apk",
+  "sha256": "dc63adfb758d501f35cda766f978c3fe409c21bc1a68e8347bdd63fe12afeb36",
+  "size": 4432225,
+  "notes": "v575：线路一保持 fty（Supprise/Kimentanm）优先，编号池 fty 线顶主卡前先抽帧同台核验，相似度低于 0.80 一律不顶（本轮拦下广西卫视、重庆卫视）；修构建机 CI 连挂（合并同台异名漏搬 meta）；手机实测优先、手机不跑才用构建机自测；台表固定 210 台不再增删，坏线只摘线不下台；内置源 2026-12-30 15:26Z 代。"
 }
